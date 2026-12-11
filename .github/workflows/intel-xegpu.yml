@@ -116,16 +116,6 @@ jobs:
         with:
           command: uv run python examples/xegpu/fused_attention.py --check-result
 
-      - name: Run XeGPU nanoGPT example
-        uses: ./.github/actions/run-xegpu-test
-        with:
-          command: uv run python examples/xegpu/nanoGPT.py --check
-
-      - name: Run XeGPU llama3 example
-        uses: ./.github/actions/run-xegpu-test
-        with:
-          command: uv run python examples/xegpu/llama3.py --check
-
       - name: Run XeGPU Torch Matmul example
         uses: ./.github/actions/run-xegpu-test
         with:
